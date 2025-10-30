@@ -1,0 +1,17 @@
+{
+  "name": "aws-bedrock-count-tokens-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmark suite for AWS Bedrock CountTokens API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "benchmark": "node src/index.js",
+    "generate": "node scripts/generateLargeContent.js"
+  },
+  "keywords": ["aws", "bedrock", "benchmark", "tokens"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.919.0"
+  }
+}
